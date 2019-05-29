@@ -11,8 +11,9 @@ First, insert a USB disk drive into your computer. **Be sure that you do not hav
 Download the utility "UNetbootin". There are binaries available for Windows, Linux and MacOSX. Open the UNetbootin utility and select "Ubuntu" from the first distribution drop-down menu and "[latest Ubuntu version]_Live_x64" from the second drop-down menu. Select your USB disk drive letter from the "Drive:" drop-down menu and click "OK". The UNetbootin utility will now download the Ubuntu live image you selected and turn your USB drive into bootable media for installing Ubuntu.
 
 # Ubuntu Installation Procedure
+Insert your newly-created bootable USB into one of the AK2's USB slots.
 ## Edit BIOS Settings
-Restart the AK2 and press [Delete], repeatedly, until the blue BIOS screen appears. Use the right arrow key to select the ""
+Restart the AK2 and press [Delete], repeatedly, until the blue BIOS screen appears. Use the right arrow key to select the "Security" tab. Highlight the "Secure Boot" tree and press [Enter]. Highlight "Secure Boot Enable" and press [Enter]. Select "Disabled" so that the "Secure Boot Enable" entry now reads "[Disabled]". Press [Esc] to go back to the main BIOS menu. Use the right arrow key again to select the "Save & Exit" tab. Under "Boot Override", select your bootable USB disk's UEFI partition. It should look something like "UEFI: Generic STORAGE DEVICE 1404, Partition 1". Save changes when prompted. The AK2 will now restart and boot into the Ubuntu installation on your bootable USB drive.
 ## Ubuntu Install Wizard
 After the Ubuntu desktop loads, double-click the "Install Ubuntu [version #] LTS" icon. Follow the installer prompts until you reach the "Installation type" prompt. Select "Something else" at this prompt and click "Continue".
 ## Create New Partitions
