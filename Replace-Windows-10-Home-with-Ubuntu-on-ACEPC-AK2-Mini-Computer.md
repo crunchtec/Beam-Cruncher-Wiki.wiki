@@ -11,14 +11,19 @@ First, insert a USB disk drive into your computer. **Be sure that you do not hav
 Download the utility "UNetbootin". There are binaries available for Windows, Linux and MacOSX. Open the UNetbootin utility and select "Ubuntu" from the first distribution drop-down menu and "[latest Ubuntu version]_Live_x64" from the second drop-down menu. Select your USB disk drive letter from the "Drive:" drop-down menu and click "OK". The UNetbootin utility will now download the Ubuntu live image you selected and turn your USB drive into bootable media for installing Ubuntu.
 
 # Ubuntu Installation Procedure
+## Edit BIOS Settings
+Restart the AK2 and press [Delete], repeatedly, until the blue BIOS screen appears. Use the right arrow key to select the ""
+## Ubuntu Install Wizard
 After the Ubuntu desktop loads, double-click the "Install Ubuntu [version #] LTS" icon. Follow the installer prompts until you reach the "Installation type" prompt. Select "Something else" at this prompt and click "Continue".
 ## Create New Partitions
 First, remove all existing Windows partitions by selecting each and clicking the "-" button. You should be left with just your device ("/dev/mmcblk1") and its free space in the disk's full size. 
 
-Next, add a partition to this free space by selecting "free space" and clicking "+". Set the size as 200 MB, the type as "Primary", the location as "Beginning of this space", the "Use as" as "FAT32 file system" and the mount point as "/boot/efi". Click "OK" to create the partition. 
+Next, add a partition to this free space by selecting "free space" and clicking "+". Set the size as 200 MB, the type as "Primary", the location as "Beginning of this space", the "Use as" as "FAT32 file system" and the mount point as "/boot/efi". This will provide your system with an EFI boot partition. Click "OK" to create the partition. 
 
 Then, add the main (root) partition using the remaining free space on the device. Select "free space" and click "+" again. The size should default to the remaining space on the disk, which is what we want. Select the type as "Logical" the location as "Beginning of this space", the "Use as" as "Ext4 journaling file system" and type (or select) the mount point as "/" (i.e. the root partition). Click "OK" to create this final partition.
 
-Lastly, under "Device for boot loader installation:", in the drop-down menu, select the disk device itself ("/dev/mmcblk1"). Then click "Install Now". When the installation has finished, remove your bootable USB from the AK2 and allow Ubuntu to restart. 
+Lastly, under "Device for boot loader installation:", in the drop-down menu, select the disk device itself ("/dev/mmcblk1"). Then click "Install Now". When the installation has finished, remove your bootable USB from the AK2 and allow Ubuntu to restart.
+
+![Partitions - ready for install](https://user-images.githubusercontent.com/44712809/58582690-89d3f300-820f-11e9-8430-0f167109659d.png)
 
 After restarting you should be greeted by the Ubuntu login prompt. You are all done!
