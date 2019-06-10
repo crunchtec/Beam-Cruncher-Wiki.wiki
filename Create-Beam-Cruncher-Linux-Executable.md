@@ -7,4 +7,4 @@ While in the directory with 'CrunchCam.py' (/Beam-Cruncher-Application/CrunchCam
 # Create New Beam Cruncher Release
 Create a new release in the Beam-Cruncher repository. Give it a new version number with the format v[Major].[Minor].[Patch]. Roll the patch number if the version is backwards-compatible and is a bugfix. Roll the minor number if the version is backward-compatible and contains a new feature. Roll the major number only if this release has a new feature that is **not** backwards-compatible.
 
-Be sure to add a license and readme text file to the release (as well as update the readme file to reflect the changes in the new release). Lastly, zip the resources folder and include this 'resources.zip' file in the new release.
+Add the BeamCruncher executable to this new release. Be sure to add a license and readme text file to the release (as well as update the readme file to reflect the changes in the new release). Lastly, zip the resources folder and include this 'resources.zip' file in the new release.
