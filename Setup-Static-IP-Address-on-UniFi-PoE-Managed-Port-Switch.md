@@ -6,3 +6,5 @@ Go to [www.ubnt.com/download/unifi]( www.ubnt.com/download/unifi) to download th
 Follow the on-screen instructions to install the UniFi Controller Software.
 # Setup UniFi Port Switch with a Static IP Address
 After the UniFi Controller software loads, click on the gear icon ('Settings') near the bottom-left corner of the screen. Select, 'Networks' from the side panel.
+
+TO BE CONTINUED
