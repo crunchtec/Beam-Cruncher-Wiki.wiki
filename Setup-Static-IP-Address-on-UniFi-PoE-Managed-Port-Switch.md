@@ -7,4 +7,6 @@ Follow the on-screen instructions to install the UniFi Controller Software.
 # Setup UniFi Port Switch with a Static IP Address
 After the UniFi Controller software loads, click on the gear icon ('Settings') near the bottom-left corner of the screen. Select, 'Networks' from the side panel.
 
+Click on the 'Devices' icon in the sidebar (the speedometer). Click on the port switch device.
+
 TO BE CONTINUED
