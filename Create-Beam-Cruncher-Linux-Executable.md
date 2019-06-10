@@ -3,7 +3,11 @@ Use git to clone the Beam-Cruncher Repository (on master branch) on a Linux mach
 # Get PyInstaller
 Get PyInstaller by typing 'sudo apt-get install python-setuptools', then 'pip install pyinstaller' - if you do not have pip already, install it by using the command: 'sudo apt-get install python-pip'.
 # Create Executable with PyInstaller
+**Important:** Make sure that you can run the BeamCruncher.py script in your current environment - test all the features to make sure that they work on this machine. All dependencies _must_ be installed in this environment for PyInstaller to build successfully.
+
 While in the directory with 'CrunchCam.py' (/Beam-Cruncher-Application/CrunchCam.py), open a terminal and type the command: 'sudo pyinstaller --onefile --icon=/resources/crunch_icon.png'. PyInstaller will not compile the BeamCruncher.py script and all of its dependencies into one executable file - this will take several minutes. After the executable file is created, you can find it in the newly-created 'dist' folder.
+
+Next, 
 # Create New Beam Cruncher Release
 Create a new release in the Beam-Cruncher repository. Give it a new version number with the format v[Major].[Minor].[Patch]. Roll the patch number if the version is backwards-compatible and is a bugfix. Roll the minor number if the version is backward-compatible and contains a new feature. Roll the major number only if this release has a new feature that is **not** backwards-compatible.
 
