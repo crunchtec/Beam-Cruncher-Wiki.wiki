@@ -25,7 +25,7 @@ Exit the settings menu window.
 # Delete Browser History/Github Login Keychain
 So the customer does not have access to our Github private repository!
 
-Also, empty the "Rubbish Bin" for style points.
+Also, empty the "Rubbish Bin" and 'Organize Desktop by Name' for style points.
 
 # Test
 This system is ready to be used as a Beam Cruncher client. Test the CrunchCam module network connections by opening the Beam Cruncher software from the Desktop and editing the Network Settings within the Crunch Cam client software to add the hostnames of all the connected CrunchCam modules. Then, restart the software and confirm that all CrunchCams are able to connect to this client computer.
