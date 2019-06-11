@@ -15,7 +15,7 @@ Disconnect the Ubuntu installation from the internet by unplugging the Ethernet 
 ## Wired Static IP Settings
 Select the **IPv4 Method** as 'Manual'. Under **Addresses**, enter '192.168.100.100' into the 'Address' box, '255.255.255.0' into the 'Netmask' box and '192.168.100.1' into the 'Gateway' box. This will instruct the Ubuntu wired internet connection to assign itself an IP address of 192.168.100.100 and connect to the Camera Servers via the 'Gateway' 192.168.100.1, which is the static IP address of the port switch - **Note:** if the port switch has not been setup with a static IP address yet, follow the instructions on this wiki to do so under 'Setup Static IP Address on UniFi PoE Managed Port Switch'.
 
-Leave the **DNS** and **Routes** options as 'Automatic' on.
+Leave the **DNS** and **Routes** options as 'Automatic' on. Select 'Apply'.
 
 Next, select the Wi-Fi menu tree and then 'Turn Off'.
 
