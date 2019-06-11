@@ -1,6 +1,6 @@
 **Before beginning:** Connect the computer that this Ubuntu installation is on to the internet via a Ethernet cable with a route to the LAN's modem - i.e. plug it into the RJ45 wall jack.
 # Create Beam Cruncher Directory
-Create the Beam Cruncher directory in the Home folder for the user 'crunch' - this can be done with the command 'sudo mkdir ~/Beam Cruncher'.
+Create the Beam Cruncher directory in the Home folder for the user 'crunch' - this can be done with the command "sudo mkdir ~/'Beam Cruncher'".
 # Install Beam Cruncher Software
 In the Beam-Cruncher repository, find the release section. Select the tree for the latest release of the Beam-Cruncher software. This tree should appear similar to the one below (for v1.0.0): [[https://github.com/crunchtec/Beam-Cruncher-Wiki/blob/master/install_screen.png | alt="Beam Cruncher Release"]] 
 
