@@ -17,6 +17,8 @@ Select the **IPv4 Method** as 'Manual'. Under **Addresses**, enter '192.168.100.
 
 Leave the **DNS** and **Routes** options as 'Automatic' on.
 
+Next, select the Wi-Fi menu tree and then 'Turn Off'.
+
 # Disable Screen Lock/ Screen Dimming
 Click on 'Activities' at the top-left of the Ubuntu Desktop. Then type 'power' in search bar and click the 'Power' icon to open the Power settings menu. Change 'Blank screen' setting to 'Never' and turn off the 'Dim screen when inactive' switch. Next, click the 'Privacy' tab in the Settings window. Turn off 'Screen Lock'.
 
