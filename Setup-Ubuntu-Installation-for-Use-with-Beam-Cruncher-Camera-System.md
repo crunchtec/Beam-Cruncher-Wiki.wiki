@@ -21,5 +21,9 @@ Leave the **DNS** and **Routes** options as 'Automatic' on.
 Click on 'Activities' at the top-left of the Ubuntu Desktop. Then type 'power' in search bar and click the 'Power' icon to open the Power settings menu. Change 'Blank screen' setting to 'Never' and turn off the 'Dim screen when inactive' switch. Next, click the 'Privacy' tab in the Settings window. Turn off 'Screen Lock'.
 
 Exit the settings menu window.
+
+# Delete Browser History/Github Login Keychain
+So the customer does not have access to our Github private repository!
+
 # Test
 This system is ready to be used as a Beam Cruncher client. Test the CrunchCam module network connections by opening the Beam Cruncher software from the Desktop and editing the Network Settings within the Crunch Cam client software to add the hostnames of all the connected CrunchCam modules. Then, restart the software and confirm that all CrunchCams are able to connect to this client computer.
