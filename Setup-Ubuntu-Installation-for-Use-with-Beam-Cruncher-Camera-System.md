@@ -6,7 +6,7 @@ In the Beam-Cruncher repository, find the release section. Select the tree for t
 
 Download the 'BeamCruncher' executable (the largest file in the release), the 'LICENSE.txt' file, the 'readme.txt' file and the 'resources.zip' file and place them in the newly created Beam Cruncher directory on the Ubuntu installation. Right click the 'resources.zip' file and click 'Extract here'. This will create a folder named 'resources' in the Beam Cruncher directory. Now delete 'resources.zip'.
 
-Next, download the 'Beam.Cruncher.desktop' file and place it in the ~/Desktop directory (i.e. place it on the Ubuntu Desktop).
+Next, download the 'Beam.Cruncher.desktop' file and place it in the ~/Desktop directory (i.e. place it on the Ubuntu Desktop). Right click on the 'Beam.Cruncher.desktop' file and select 'Properties'. Then, select the 'Permissions' tab. and check the 'Allow executing file as a program' box.
 
 Double-click the 'Beam.Cruncher.desktop' file and accept any message/warning, if prompted. The Beam Cruncher software should now launch and the desktop icon should change to a Crunch 'C' logo.
 # Setup Wired Static IP
