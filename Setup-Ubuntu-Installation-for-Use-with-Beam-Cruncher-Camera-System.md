@@ -4,7 +4,7 @@ Create the Beam Cruncher directory in the Home folder for the user 'crunch' - th
 # Install Beam Cruncher Software
 In the Beam-Cruncher repository, find the release section. Select the tree for the latest release of the Beam-Cruncher software. This tree should appear similar to the one below (for v1.0.0): [[https://github.com/crunchtec/Beam-Cruncher-Wiki/blob/master/install_screen.png | alt="Beam Cruncher Release"]] 
 
-Download the 'BeamCruncher' executable (the largest file in the release), the 'LICENSE.txt' file, the 'readme.txt' file and the 'resources.zip' file and place them in the newly created Beam Cruncher directory on the Ubuntu installation. Right click the 'resources.zip' file and click 'Extract here'. This will create a folder named 'resources' in the Beam Cruncher directory.
+Download the 'BeamCruncher' executable (the largest file in the release), the 'LICENSE.txt' file, the 'readme.txt' file and the 'resources.zip' file and place them in the newly created Beam Cruncher directory on the Ubuntu installation. Right click the 'resources.zip' file and click 'Extract here'. This will create a folder named 'resources' in the Beam Cruncher directory. Now delete 'resources.zip'.
 
 Next, download the 'Beam.Cruncher.desktop' file and place it in the ~/Desktop directory (i.e. place it on the Ubuntu Desktop).
 
@@ -24,6 +24,8 @@ Exit the settings menu window.
 
 # Delete Browser History/Github Login Keychain
 So the customer does not have access to our Github private repository!
+
+Also, empty the "Rubbish Bin" for style points.
 
 # Test
 This system is ready to be used as a Beam Cruncher client. Test the CrunchCam module network connections by opening the Beam Cruncher software from the Desktop and editing the Network Settings within the Crunch Cam client software to add the hostnames of all the connected CrunchCam modules. Then, restart the software and confirm that all CrunchCams are able to connect to this client computer.
