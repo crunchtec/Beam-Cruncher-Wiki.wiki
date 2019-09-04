@@ -5,7 +5,7 @@ Download the latest Raspbian Lite image from [https://www.raspberrypi.org/downlo
 Extract the image file from it's .zip folder.
 ## Flash an SD card with Raspbian image
 Use your favorite program to flash the Raspbian image to an SD card (at least 8 GB in size). On Windows, I use "Win32DiskImager".
-# Configure the Raspberry Pi Zero
+# Configure the Raspbian Operating System
 After the Raspbian image has been successfully flashed to the SD card, create an empty text file named "ssh.txt" and place it on the SD card. Then, eject the SD card and insert it into the Raspberry Pi Zero. 
 
 Connect the Raspberry Pi Zero to your local network with a USB Ethernet adapter. Power on the Raspberry Pi Zero.
@@ -33,3 +33,19 @@ Select menu item 5 (Interfacing Options), then set the Interfacing options as fo
 Select menu item 8 (Update) and allow the Raspbian OS to update itself.
 
 Select Finish. Enter the command 'sudo reboot' to reboot the Pi.
+## Disable Bluetooth and Wifi
+To disable Bluetooth and Wifi, enter the command 'sudo nano /boot/config.txt' and add the following 2 lines:
+> dtoverlay=pi3-disable-wifi
+
+> dtoverlay=pi3-disable-bt
+
+Save the modified config.txt file. After the next reboot, the Bluetooth and Wifi adapters will be disabled.
+# Setup CrunchCam Module Software
+## Install git
+Install git by typing the command 'sudo apt-get install git'
+## Clone the CrunchCam repository
+Navigate to the home directory by typing the command 'cd /home/pi'.
+## Replace default rc.local with CrunchCam rc.local
+Navigate to the inner CrunchCam directory in the cloned repository by typing 'cd ~/CrunchCam/CrunchCam'.
+
+Replace the default rc.local file (which tells the Pi to launch the CrunchCam.py script at startup) with the CrunchCam rc.local file by typing the command 'sudo cp rc.local /etc/rc.local'.
