@@ -48,6 +48,7 @@ Navigate to the home directory by typing the command 'cd /home/pi'.
 ## Install pip3
 Install pip3 (to install Python packages) by typing the command 'sudo apt-get install python3-pip'.
 ## Install all CrunchCam dependencies
+Use the command 'pip3 install [package name]' to install all of the following dependencies:
 TODO: LIST ALL DEPENDENCIES HERE
 ## Replace default rc.local with CrunchCam rc.local
 Navigate to the inner CrunchCam directory in the cloned repository by typing 'cd ~/CrunchCam/CrunchCam'.
