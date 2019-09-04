@@ -94,6 +94,7 @@ Installing OpenCV on Raspbian is more involved because, as of this writing (Sept
 16. make
 
 **Note:** this step will take a very long time (> 2 hours).
+
 17. sudo make install
 18. sudo ldconfig
 19. sudo apt-get update
