@@ -45,6 +45,8 @@ Save the modified config.txt file. After the next reboot, the Bluetooth and Wifi
 Install git by typing the command 'sudo apt-get install git'
 ## Clone the CrunchCam repository
 Navigate to the home directory by typing the command 'cd /home/pi'.
+## Install all CrunchCam dependencies
+TODO: LIST ALL DEPENDENCIES HERE
 ## Replace default rc.local with CrunchCam rc.local
 Navigate to the inner CrunchCam directory in the cloned repository by typing 'cd ~/CrunchCam/CrunchCam'.
 
