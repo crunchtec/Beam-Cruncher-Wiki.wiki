@@ -46,7 +46,7 @@ To disable Bluetooth and Wifi, enter the command 'sudo nano /boot/config.txt' an
 Save the modified config.txt file. After the next reboot, the Bluetooth and Wifi adapters will be disabled.
 # Setup CrunchCam Module Software
 ## Install git
-Install git by typing the command "sudo apt-get install git"
+Install git by typing the command "sudo apt install git"
 ## Clone the CrunchCam repository
 Navigate to the home directory by typing the command "cd /home/pi". Clone the CrunchCam repository with the command "git clone https://github.com/crunchtec/CrunchCam".
 ## Install pip3
@@ -63,7 +63,7 @@ Use the command "sudo apt install [package name]" to install all of the followin
 * python3-dev
 * libatlas-base-dev
 
-(**Note:** these packages can be installed with the single command: "sudo apt-get install python-dev libatlas-base-dev")
+(**Note:** these packages can be installed with the single command: "sudo apt install python-dev libatlas-base-dev")
 ### Installing OpenCV 4.1 for Python3/C++
 Installing OpenCV 4.1 on Raspbian is more involved because, as of this writing (September 4th, 2019), there are no pip wheels for python 3.7 on Linux OSes with ARM architecture.
 
@@ -80,7 +80,7 @@ Enter the commands that follow (without the double quotes) in order to install O
 6. "sudo apt install libtiff-dev zlib1g-dev"
 7. "sudo apt install libjpeg-dev libpng-dev"
 8. "sudo apt install libavcodec-dev libavformat-dev libswscale-dev libv4l-dev"
-9. "sudo apt-get install libxvidcore-dev libx264-dev"
+9. "sudo apt install libxvidcore-dev libx264-dev"
 10. "sudo apt install python-numpy python3-numpy"
 ### Add OpenCV 4.1 Library Path to .bashrc
 This step is necessary to allow the Python interpreter to find the location of the OpenCV library we just installed. Enter the following commands (without the double quotes) to add the OpenCV 4.1 library path to .bashrc:
