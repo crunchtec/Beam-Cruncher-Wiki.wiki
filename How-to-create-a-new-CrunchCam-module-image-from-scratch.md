@@ -80,11 +80,19 @@ Enter the commands that follow (without the double quotes) in order to install O
 8. "sudo apt install libavcodec-dev libavformat-dev libswscale-dev libv4l-dev"
 9. "sudo apt-get install libxvidcore-dev libx264-dev"
 10. "sudo apt install python-numpy python3-numpy"
-### TODO: why is this neccessary?
+### Add OpenCV 4.1 Library Path to .bashrc
+This step is necessary to allow the Python interpreter to find the location of the OpenCV library we just installed. Enter the following commands (without the double quotes) to add the OpenCV 4.1 library path to .bashrc:
 1. "echo 'export LD_LIBRARY_PATH=/opt/opencv-4.1.0/lib:$LD_LIBRARY_PATH' >> .bashrc"
 2. ". .bashrc"
 3. "sudo ln -s /opt/opencv-4.1.0/lib/python2.7/dist-packages/cv2 /usr/lib/python2.7/dist-packages/cv2"
 4. "sudo ln -s /opt/opencv-4.1.0/lib/python3.7/dist-packages/cv2 /usr/lib/python3/dist-packages/cv2"
+### Test OpenCV Installation
+To test the OpenCV installation with Python3, type the following commands (again, without the double quotes):
+#### Open a python3 shell
+1. "python3"
+#### Attempt to import OpenCV
+2. "import cv2"
+If no error is displayed, the python interpreter has successfully found our OpenCV installation!
 ## Replace default rc.local with CrunchCam rc.local
 Navigate to the inner CrunchCam directory in the cloned repository by typing 'cd ~/CrunchCam/CrunchCam'.
 
