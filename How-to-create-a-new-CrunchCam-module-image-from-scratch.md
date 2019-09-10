@@ -80,6 +80,7 @@ Enter the commands that follow in order to install OpenCV 4.1 for Python3/C++ (s
 8. sudo apt install libavcodec-dev libavformat-dev libswscale-dev libv4l-dev
 9. sudo apt-get install libxvidcore-dev libx264-dev
 10. sudo apt install python-numpy python3-numpy
+
 ## Replace default rc.local with CrunchCam rc.local
 Navigate to the inner CrunchCam directory in the cloned repository by typing 'cd ~/CrunchCam/CrunchCam'.
 
