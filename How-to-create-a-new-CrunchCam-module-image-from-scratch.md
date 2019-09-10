@@ -65,22 +65,26 @@ Use the command 'sudo apt install [package name]' to install all of the followin
 ### Installing OpenCV 4.1 for Python3/C++
 Installing OpenCV 4.1 on Raspbian is more involved because, as of this writing (September 4th, 2019), there are no pip wheels for python 3.7 on Linux OSes with ARM architecture.
 
-Enter the commands that follow in order to install OpenCV 4.1 for Python3/C++ (sans GUI):
+Enter the commands that follow (without the double quotes) in order to install OpenCV 4.1 for Python3/C++ (sans GUI):
 #### Download the PiZero OpenCV 4.1 release from GitHub
-1. wget https://github.com/sol-prog/raspberry-pi-opencv/releases/download/opencv4rpi2.1/opencv-4.1.0-pizero-no-gui.tar.bz2
+1. "wget https://github.com/sol-prog/raspberry-pi-opencv/releases/download/opencv4rpi2.1/opencv-4.1.0-pizero-no-gui.tar.bz2"
 #### Extract the release files
-2. tar xfv opencv-4.1.0-pizero-no-gui.tar.bz2
+2. "tar xfv opencv-4.1.0-pizero-no-gui.tar.bz2"
 #### Move the extracted release folder to /opt and delete downloaded tar file
-3. sudo mv opencv-4.1.0 /opt
-4. rm opencv-4.1.0-pizero-no-gui.tar.bz2
+3. "sudo mv opencv-4.1.0 /opt"
+4. "rm opencv-4.1.0-pizero-no-gui.tar.bz2"
 #### Install OpenCV 4.1 dependencies
-5. sudo apt install libgtk-3-dev libcanberra-gtk3-dev
-6. sudo apt install libtiff-dev zlib1g-dev
-7. sudo apt install libjpeg-dev libpng-dev
-8. sudo apt install libavcodec-dev libavformat-dev libswscale-dev libv4l-dev
-9. sudo apt-get install libxvidcore-dev libx264-dev
-10. sudo apt install python-numpy python3-numpy
-
+5. "sudo apt install libgtk-3-dev libcanberra-gtk3-dev"
+6. "sudo apt install libtiff-dev zlib1g-dev"
+7. "sudo apt install libjpeg-dev libpng-dev"
+8. "sudo apt install libavcodec-dev libavformat-dev libswscale-dev libv4l-dev"
+9. "sudo apt-get install libxvidcore-dev libx264-dev"
+10. "sudo apt install python-numpy python3-numpy"
+### TODO: why is this neccessary?
+1. "echo 'export LD_LIBRARY_PATH=/opt/opencv-4.1.0/lib:$LD_LIBRARY_PATH' >> .bashrc"
+2. ". .bashrc"
+3. "sudo ln -s /opt/opencv-4.1.0/lib/python2.7/dist-packages/cv2 /usr/lib/python2.7/dist-packages/cv2"
+4. "sudo ln -s /opt/opencv-4.1.0/lib/python3.7/dist-packages/cv2 /usr/lib/python3/dist-packages/cv2"
 ## Replace default rc.local with CrunchCam rc.local
 Navigate to the inner CrunchCam directory in the cloned repository by typing 'cd ~/CrunchCam/CrunchCam'.
 
