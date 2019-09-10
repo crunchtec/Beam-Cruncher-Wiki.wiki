@@ -48,7 +48,7 @@ Install git by typing the command 'sudo apt-get install git'
 ## Clone the CrunchCam repository
 Navigate to the home directory by typing the command 'cd /home/pi'. Clone the CrunchCam repository with the command 'git clone https://github.com/crunchtec/CrunchCam'.
 ## Install pip3
-Install pip3 (to install Python packages) by typing the command 'sudo apt-get install python3-pip'.
+Install pip3 (to install Python packages) by typing the command 'sudo apt install python3-pip'.
 ## Install all CrunchCam dependencies
 Use the command 'pip3 install [package name]' to install all of the following packages:
 * PiCamera
@@ -57,48 +57,29 @@ Use the command 'pip3 install [package name]' to install all of the following pa
 
 (**Note:** these packages can be installed with the single command: 'pip3 install PiCamera scipy matplotlib')
 
-Use the command 'sudo apt-get install [package name]' to install all of the following packages:
+Use the command 'sudo apt install [package name]' to install all of the following packages:
 * python3-dev
 * libatlas-base-dev
 
 (**Note:** these packages can be installed with the single command: 'sudo apt-get install python-dev libatlas-base-dev')
-### Installing OpenCV for Python3
-Installing OpenCV on Raspbian is more involved because, as of this writing (September 4th, 2019), there are no pre-compiled wheels for python 3.7 on Linux OSes with ARM architecture. Enter the following commands to build OpenCV on the Raspberry Pi:
-1. cd ~/
-2. sudo apt-get install build-essential cmake pkg-config
-3. sudo apt-get install libjpeg-dev libtiff-dev libjasper-dev libpng12-dev
-4. sudo apt-get install libavcodec-dev libavformat-dev libswscale-dev libv4l-dev
-5. sudo apt-get install libxvidcore-dev libx264-dev
-6. sudo apt-get install libgtk2.0-dev libgtk-3-dev
-7. sudo apt-get install libatlas-base-dev gfortran
-8. wget -O opencv.zip https://github.com/opencv/opencv/archive/[LATEST STABLE VERSION].zip
-9. wget -O opencv_contrib.zip https://github.com/opencv/opencv_contrib/archive/[LATEST STABLE VERSION].zip
-**Note:** Check [https://opencv.org/releases/](https://opencv.org/releases/) for the latest stable release of OpenCV.
-10. unzip opencv.zip
-11. unzip opencv_contrib.zip
-12. cd ~/opencv-[LATEST STABLE VERSION]/
-13. mkdir build
-14. cd build
-15. cmake -D CMAKE_BUILD_TYPE=RELEASE \
-    -D CMAKE_INSTALL_PREFIX=/usr/local \
-    -D INSTALL_PYTHON_EXAMPLES=ON \
-    -D OPENCV_EXTRA_MODULES_PATH=~/opencv_contrib-[LATEST STABLE VERSION]/modules \
-    -D ENABLE_NEON=ON \
-    -D ENABLE_VFPV3=ON \
-    -D WITH_FFMPEG=ON \
-    -D WITH_GSTREAMER=ON \
-    -D BUILD_EXAMPLES=ON ..
+### Installing OpenCV 4.1 for Python3/C++
+Installing OpenCV 4.1 on Raspbian is more involved because, as of this writing (September 4th, 2019), there are no pip wheels for python 3.7 on Linux OSes with ARM architecture.
 
-**Note:** this step will take some time (~15 min).
-
-16. make
-
-**Note:** this step will take a very long time (> 2 hours).
-
-17. sudo make install
-18. sudo ldconfig
-19. sudo apt-get update
-20. sudo reboot (restart the system to complete the install of OpenCV)
+Enter the commands that follow in order to install OpenCV 4.1 for Python3/C++ (sans GUI):
+### Download the PiZero OpenCV 4.1 release from GitHub
+1. wget https://github.com/sol-prog/raspberry-pi-opencv/releases/download/opencv4rpi2.1/opencv-4.1.0-pizero-no-gui.tar.bz2
+### Extract the release files
+2. tar xfv opencv-4.1.0-pizero-no-gui.tar.bz2
+### Move the extracted release folder to /opt and delete downloaded tar file
+3. sudo mv opencv-4.1.0 /opt
+4. rm opencv-4.1.0-pizero-no-gui.tar.bz2
+### Install OpenCV 4.1 dependencies
+5. sudo apt install libgtk-3-dev libcanberra-gtk3-dev
+6. sudo apt install libtiff-dev zlib1g-dev
+7. sudo apt install libjpeg-dev libpng-dev
+8. sudo apt install libavcodec-dev libavformat-dev libswscale-dev libv4l-dev
+9. sudo apt-get install libxvidcore-dev libx264-dev
+10. sudo apt install python-numpy python3-numpy
 ## Replace default rc.local with CrunchCam rc.local
 Navigate to the inner CrunchCam directory in the cloned repository by typing 'cd ~/CrunchCam/CrunchCam'.
 
