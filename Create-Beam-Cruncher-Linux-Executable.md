@@ -1,7 +1,7 @@
 # Clone the Beam-Cruncher Repository on a Linux OS
 Use git to clone the Beam-Cruncher Repository (on master branch) on a Linux machine. 
 # Get PyInstaller
-Get PyInstaller by typing 'sudo apt-get install python-setuptools', then 'pip install pyinstaller' - if you do not have pip already, install it by using the command: 'sudo apt-get install python-pip'.
+Get PyInstaller by typing 'sudo apt-get install python-setuptools', then 'pip3 install pyinstaller' - if you do not have pip already, install it by using the command: 'sudo apt-get install python-pip'.
 # Create Executable with PyInstaller
 **Important:** Make sure that you can run the BeamCruncher.py script in your current environment - test all the features to make sure that they work on this machine. All dependencies _must_ be installed in this environment for PyInstaller to build successfully.
 
