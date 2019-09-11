@@ -1,1 +1,1 @@
-Welcome to the Beam Cruncher Wiki!
+Welcome to the BeamCruncher Wiki!
