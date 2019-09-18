@@ -33,7 +33,17 @@ line which unpacks the Pylon5 runtime executable. The "ExecWait" command will in
 
 Then, add the lines:
 ``` bash
-; Uninstall Basler USB camera drivers
+Function un.keepUserFilesPrompt
+  MessageBox MB_ICONQUESTION|MB_YESNO|MB_DEFBUTTON2 "Would you like to keep your settings files?" IDYES +2
+  RMDir /r "$LOCALAPPDATA\CrunchTechnologies\BeamCruncherPlus"
+FunctionEnd
+```
+which defines a function which prompts the user with "Would you like to keep your settings files?" and deletes the settings files (in AppData/Local) if the user selects "No".
+Lastly, add the lines:
+``` bash
+  ; Provide checkbox to allow user to keep user settings
+  call un.keepUserFilesPrompt
+  ; Uninstall Basler USB camera drivers
   DetailPrint "Removing USB camera drivers..."
   ExecWait '"$INSTDIR\drivers\pylon_5_Runtime_5.0.12.11830.exe" /uninstall /quiet'
   DetailPrint "Done."
