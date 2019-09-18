@@ -1,7 +1,7 @@
 This wiki page describes how to create a Beam Cruncher Plus installer for Windows 10 with the Nullsoft Scriptable Install System (NSIS).
 # Prepare Files
 To create the installer, gather the following files in a single folder:
-> BeamCruncher.exe (Pyinstaller-generated executable - tested)
+> BeamCruncherPlus directory, containing all modules needed to run your Python script (including Pyinstaller-generated executable - be sure to thoroughly test this build first!)
 
 > LICENSE.txt
 
