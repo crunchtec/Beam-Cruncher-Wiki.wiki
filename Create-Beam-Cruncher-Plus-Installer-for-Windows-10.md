@@ -55,3 +55,5 @@ to the beginning of the Uninstall section ("Section Uninstall"), near the bottom
 Lastly, compile and build the installer by right-clicking the name of the script in the "Window list" and select "Compile script". This will leave your compiled installer in the same directory as your .nsi script file.
 
 Be sure to test that the installer is able to find/install Pylon runtime as a separate program or your USB camera drivers will not be installed! Also test that the Pylon runtime application is removed when the uninstaller is run - this ensures that old versions of the driver do not linger if the Beam Cruncher software is uninstalled.
+
+Be sure to place the installer script (.nsi) file you used to generate the installer on the CrunchFTP @:\\PiCrunchFTP\CrunchFTP\Camera project\Installer Scripts\Beam Cruncher Plus
