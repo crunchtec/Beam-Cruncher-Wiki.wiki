@@ -9,7 +9,7 @@ Run your application with the desired Python revision and test all functionality
 ## Install Pyinstaller and Create a SPEC File
 Install the "pyinstaller" package by using the same "pip install" command you used in the last step. Pyinstaller is used to build the executable from your Python script and is cross-platform. However, Pyinstaller will only be able to build an installer for the operating system you are running it on, that is, a Pyinstaller build run on Windows will produce a Windows .exe file, etc.
 
-To create a new SPEC file, type the command "pyi-makespec --onefile BeamCruncher.py". This will generate a SPEC file for the BeamCruncher.py Python script. Open the BeamCruncher.spec file created in your favorite text editor.
+To create a new SPEC file, type the command "pyi-makespec --onedir BeamCruncher.py". This will generate a SPEC file for the BeamCruncher.py Python script. Open the BeamCruncher.spec file created in your favorite text editor.
 ### Add Basler PyPylon/Pylon dlls to Spec File
 The Beam Cruncher Plus uses USB cameras that require pypylon/pylon so's (shared object files - essentially dlls for Linux). Include these in your build by adding the following lines to the top of your spec file (just after any "utf-8" declaration, if there):
 ``` python
@@ -71,7 +71,7 @@ Run your application with the desired Python revision and test all functionality
 ## Install Pyinstaller and Create a SPEC File
 Install the "pyinstaller" package by using the same "pip install" command you used in the last step. Pyinstaller is used to build the executable from your Python script and is cross-platform. However, Pyinstaller will only be able to build an installer for the operating system you are running it on, that is, a Pyinstaller build run on Windows will produce a Windows .exe file, etc.
 
-To create a new SPEC file, type the command "pyi-makespec --onefile BeamCruncher.py". This will generate a SPEC file for the BeamCruncher.py Python script. Open the BeamCruncher.spec file created in your favorite text editor.
+To create a new SPEC file, type the command "pyi-makespec --onedir BeamCruncher.py". This will generate a SPEC file for the BeamCruncher.py Python script. Open the BeamCruncher.spec file created in your favorite text editor.
 ### Add Basler PyPylon/Pylon dlls to Spec File
 The Beam Cruncher Plus uses USB cameras that require pypylon/pylon dlls . Include these in your build by adding the following lines to the top of your spec file (just after any "utf-8" declaration, if there):
 ``` python
@@ -126,4 +126,4 @@ To build the Beam Cruncher Plus executable, run the command "pyinstaller BeamCru
 
 If successfully built, the executable can be found in the newly created "dist" directory.
 # Final Notes
-If your Pyinstaller build is having issues finding any of the modules required, help it out by adding those modules to the "pathex" parameter in the Analysis object constructor of the spec file. Also, for debugging, set the "debug" and "console" parameters in the EXE constructor to "True". Lastly, it is easier to debug in "--onedir" instead of "--onefile" mode for the "pyi-makespec" command as all of the modules that Pyinstaller could find will be shown in the build folders.
+If your Pyinstaller build is having issues finding any of the modules required, help it out by adding those modules to the "pathex" parameter in the Analysis object constructor of the spec file. Also, for debugging, set the "debug" and "console" parameters in the EXE constructor to "True".
