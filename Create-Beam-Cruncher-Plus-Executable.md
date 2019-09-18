@@ -9,7 +9,7 @@ Run your application with the desired Python revision and test all functionality
 ## Install Pyinstaller and Create a SPEC File
 Install the "pyinstaller" package by using the same "pip install" command you used in the last step. Pyinstaller is used to build the executable from your Python script and is cross-platform. However, Pyinstaller will only be able to build an installer for the operating system you are running it on, that is, a Pyinstaller build run on Windows will produce a Windows .exe file, etc.
 
-**Note: SPEC files are stored on the CrunchFTP server @: \\PiCrunchFTP\CrunchFTP\Camera project\Pyinstaller SPEC files**
+**Note: SPEC files used for previous releases are stored on the CrunchFTP server @: \\PiCrunchFTP\CrunchFTP\Camera project\Pyinstaller SPEC files**
 
 To create a new SPEC file, type the command "pyi-makespec --onedir BeamCruncher.py". This will generate a SPEC file for the BeamCruncher.py Python script. Open the BeamCruncher.spec file created in your favorite text editor.
 ### Add Basler PyPylon/Pylon dlls to Spec File
