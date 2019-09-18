@@ -129,3 +129,5 @@ To build the Beam Cruncher Plus executable, run the command "pyinstaller BeamCru
 If successfully built, the executable can be found in the newly created "dist" directory.
 # Final Notes
 If your Pyinstaller build is having issues finding any of the modules required, help it out by adding those modules to the "pathex" parameter in the Analysis object constructor of the spec file. Also, for debugging, set the "debug" and "console" parameters in the EXE constructor to "True".
+
+Lastly, be sure to place your SPEC file used in the CrunchFTP directory: \\PiCrunchFTP\CrunchFTP\Camera project\Pyinstaller SPEC files.
