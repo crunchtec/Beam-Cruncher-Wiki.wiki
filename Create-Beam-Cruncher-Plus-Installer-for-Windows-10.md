@@ -31,7 +31,7 @@ File "drivers\pylon_5_Runtime_5.0.12.11830.exe"
 ```
 line which unpacks the Pylon5 runtime executable. The "ExecWait" command will install the USB drivers, quietly (i.e. w/o prompting the user).
 
-Then, add the lines:
+Then, just before the Uninstall Section add the lines:
 ``` bash
 Function un.keepUserFilesPrompt
   MessageBox MB_ICONQUESTION|MB_YESNO|MB_DEFBUTTON2 "Would you like to keep your settings files?" IDYES +2
