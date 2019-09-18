@@ -12,7 +12,9 @@ To create the installer, gather the following files in a single folder:
 > pylon_5_Runtime_5.0.12.11830.exe (version may be updated)
 
 # Generate Installer Build Script
-Download "NSIS" ([https://nsis.sourceforge.io/Download](https://nsis.sourceforge.io/Download)) and the "HM NIS Edit software" ([http://hmne.sourceforge.net/](http://hmne.sourceforge.net/)). Install both. 
+Download "NSIS" ([https://nsis.sourceforge.io/Download](https://nsis.sourceforge.io/Download)) and the "HM NIS Edit software" ([http://hmne.sourceforge.net/](http://hmne.sourceforge.net/)). Install both.
+
+**Note: Installer scripts (.nsi files) from previous releases are stored on the CrunchFTP server @: \\PiCrunchFTP\CrunchFTP\Camera project\Pyinstaller SPEC files**
 
 Open the "HM NIS Edit" application and select File -> New script from Wizard...
 
