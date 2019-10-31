@@ -36,7 +36,7 @@ Select menu item 8 (Update) and allow the Raspbian OS to update itself.
 
 Select Finish. Enter the command 'sudo reboot' to reboot the Pi.
 
-After the Pi finishes rebooting, retype the command "ssh pi@[Pi Zero IP Address]" into a terminal to ssh back into the Pi (remember that Pi's password is now 'Crunch!').
+After the Pi finishes rebooting, retype the command "ssh pi@[Pi Zero IP Address]" into a terminal to ssh back into the Pi (remember that pi's password is now 'Crunch!').
 ## Disable Bluetooth and Wifi
 To disable Bluetooth and Wifi, enter the command 'sudo nano /boot/config.txt' and add the following 2 lines:
 > dtoverlay=pi3-disable-wifi
