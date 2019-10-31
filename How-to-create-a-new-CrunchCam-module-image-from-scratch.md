@@ -6,7 +6,7 @@ Extract the image file from it's .zip folder.
 ## Flash an SD card with Raspbian image
 Use your favorite program to flash the Raspbian image to an SD card (at least 8 GB in size - but 16 GB is recommended). On Windows, I use "Win32DiskImager".
 # Configure the Raspbian Operating System
-After the Raspbian image has been successfully flashed to the SD card, create an empty text file named "ssh.txt" and place it on the SD card. Then, eject the SD card and insert it into the Raspberry Pi Zero. 
+After the Raspbian image has been successfully flashed to the SD card, create an empty text file named "ssh.txt" and place it on the 'boot' partition of the SD card. Then, eject the SD card and insert it into the Raspberry Pi Zero. 
 
 Connect the Raspberry Pi Zero to your local network with a USB Ethernet adapter. Power on the Raspberry Pi Zero.
 
