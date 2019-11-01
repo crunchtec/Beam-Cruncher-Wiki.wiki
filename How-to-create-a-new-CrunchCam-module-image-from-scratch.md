@@ -48,7 +48,7 @@ Save the modified config.txt file. After the next reboot, the Bluetooth and Wifi
 ## Install git
 Install git by typing the command "sudo apt install git"
 ## Clone the CrunchCam repository
-Navigate to the home directory by typing the command "cd ~". Clone the CrunchCam repository with the command "git clone https://github.com/crunchtec/CrunchCam".
+Navigate to the home directory by typing the command "cd ~". Clone the CrunchCam repository with the command "git clone https://github.com/crunchtec/CrunchCam". Type the command 'rm ~/CrunchCam/.git' to remove the hidden git directory, which will turn the CrunchCam folder into a normal directory, rather than one associated with a git repository.
 ## Install pip3
 Install pip3 (to install Python packages) by typing the command "sudo apt install python3-pip".
 ## Install all CrunchCam dependencies
