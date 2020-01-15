@@ -66,6 +66,7 @@ Use the command "sudo apt install [package name]" to install all of the followin
 * libilmbase-dev 
 * libopenexr-dev 
 * libgstreamer1.0-dev
+* libopencv-dev
 * opencv-python
 
 (**Note:** these packages can be installed with the single command: "sudo apt install python3-scipy python-dev libatlas-base-dev libjasper-dev libilmbase-dev libopenexr-dev libgstreamer1.0-dev opencv-python")
