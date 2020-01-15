@@ -62,8 +62,13 @@ Use the command "sudo apt install [package name]" to install all of the followin
 * python3-scipy
 * python3-dev
 * libatlas-base-dev
+* libjasper-dev
+* libilmbase-dev 
+* libopenexr-dev 
+* libgstreamer1.0-dev
+* opencv-python
 
-(**Note:** these packages can be installed with the single command: "sudo apt install python3-scipy python-dev libatlas-base-dev")
+(**Note:** these packages can be installed with the single command: "sudo apt install python3-scipy python-dev libatlas-base-dev libjasper-dev libilmbase-dev libopenexr-dev libgstreamer1.0-dev opencv-python")
 ### Installing OpenCV 4.1 for Python3/C++
 Installing OpenCV 4.1 on Raspbian is more involved because, as of this writing (September 4th, 2019), there are no pip wheels for python 3.7 on Linux OSes with ARM architecture.
 
