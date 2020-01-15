@@ -54,16 +54,16 @@ Install pip3 (to install Python packages) by typing the command "sudo apt instal
 ## Install all CrunchCam dependencies
 Use the command "pip3 install [package name]" to install all of the following packages:
 * PiCamera
-* scipy
 * matplotlib
 
-(**Note:** these packages can be installed with the single command: "pip3 install PiCamera scipy matplotlib")
+(**Note:** these packages can be installed with the single command: "pip3 install PiCamera matplotlib")
 
 Use the command "sudo apt install [package name]" to install all of the following packages:
+* python3-scipy
 * python3-dev
 * libatlas-base-dev
 
-(**Note:** these packages can be installed with the single command: "sudo apt install python-dev libatlas-base-dev")
+(**Note:** these packages can be installed with the single command: "sudo apt install python3-scipy python-dev libatlas-base-dev")
 ### Installing OpenCV 4.1 for Python3/C++
 Installing OpenCV 4.1 on Raspbian is more involved because, as of this writing (September 4th, 2019), there are no pip wheels for python 3.7 on Linux OSes with ARM architecture.
 
