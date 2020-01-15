@@ -6,12 +6,12 @@ Extract the image file from it's .zip folder.
 ## Flash an SD card with Raspbian image
 Use your favorite program to flash the Raspbian image to an SD card (at least 8 GB in size - but 16 GB is recommended). On Windows, I use "Win32DiskImager".
 # Configure the Raspbian Operating System
-After the Raspbian image has been successfully flashed to the SD card, create an empty text file named "ssh.txt" and place it on the 'boot' partition of the SD card. Then, eject the SD card and insert it into the Raspberry Pi Zero. 
+After the Raspbian image has been successfully flashed to the SD card, create an empty text file named "ssh.txt" and place it on the 'boot' partition of the SD card. Then, eject the SD card and insert it into the Raspberry Pi 4. 
 
-Connect the Raspberry Pi Zero to your local network with a USB Ethernet adapter. Power on the Raspberry Pi Zero.
+Connect the Raspberry Pi 4to your local network with a USB Ethernet adapter. Power on the Raspberry Pi 4.
 
-In your router's configuration page, determine the IP address of your Pi. With this address, ssh into the Pi by typing "ssh pi@[Pi Zero IP Address]" into a terminal (this command should work unmodified on most operating systems). The default password is 'raspberry'.
-## Configure Raspberry Pi Zero with raspi-config
+In your router's configuration page, determine the IP address of your Pi. With this address, ssh into the Pi by typing "ssh pi@[Pi 4 IP Address]" into a terminal (this command should work unmodified on most operating systems). The default password is 'raspberry'.
+## Configure Raspberry Pi 4 with raspi-config
 After ssh-ing into the Pi, type the command 'sudo raspi-config'.
 ### Change Password
 Select menu item 1 (Change User Password) to change the password. Set it to 'Crunch!'.
@@ -36,7 +36,7 @@ Select menu item 8 (Update) and allow the Raspbian OS to update itself.
 
 Select Finish. Enter the command 'sudo reboot' to reboot the Pi.
 
-After the Pi finishes rebooting, retype the command "ssh pi@[Pi Zero IP Address]" into a terminal to ssh back into the Pi (remember that pi's password is now 'Crunch!').
+After the Pi finishes rebooting, retype the command "ssh pi@[Pi 4 IP Address]" into a terminal to ssh back into the Pi (remember that pi's password is now 'Crunch!').
 ## Disable Bluetooth and Wifi
 To disable Bluetooth and Wifi, enter the command 'sudo nano /boot/config.txt' and add the following 2 lines:
 > dtoverlay=pi3-disable-wifi
