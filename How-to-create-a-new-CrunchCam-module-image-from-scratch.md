@@ -100,4 +100,13 @@ Navigate to the inner CrunchCam directory in the cloned repository by typing 'cd
 
 Replace the default rc.local file (which tells the Pi to launch the CrunchCam.py script at startup) with the CrunchCam rc.local file by typing the command 'sudo cp rc.local /etc/rc.local'.
 
+## Local NTP Client Setup
+Install ntpdate with the command: 'apt-get install ntpdate'.
+
+Disable the systemd time sync service with the command: 'sudo systemctl disable systemd-timesyncd'.
+
 Replace the default ntp.conf file (which tells the Pi to sync its time with a local NTP server - the Beam Cruncher computer @ 192.168.1.10) with the ntp.conf file in the CrunchCam repo. This file can be copied into place with the command: 'sudo cp ntp.conf /etc/ntp.conf'.
+
+Enable the NTP service with the command: 'sudo systemctl enable ntp.service'.
+
+Restart the CrunchCam and check that the time is synchronized with the Beam Cruncher client after ~10 minutes (when the Beam Cruncher client is fully setup + running!).
