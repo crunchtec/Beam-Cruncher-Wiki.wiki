@@ -39,9 +39,9 @@ Select Finish. Enter the command 'sudo reboot' to reboot the Pi.
 After the Pi finishes rebooting, retype the command "ssh pi@[Pi 4 IP Address]" into a terminal to ssh back into the Pi (remember that pi's password is now 'Crunch!').
 ## Disable Bluetooth and Wifi
 To disable Bluetooth and Wifi, enter the command 'sudo nano /boot/config.txt' and add the following 2 lines:
-> dtoverlay=pi3-disable-wifi
+> dtoverlay=disable-wifi
 
-> dtoverlay=pi3-disable-bt
+> dtoverlay=disable-bt
 
 Save the modified config.txt file. After the next reboot, the Bluetooth and Wifi adapters will be disabled.
 # Setup CrunchCam Module Software
