@@ -96,4 +96,4 @@ Replace the default ntp.conf file (which tells the Pi to sync its time with a lo
 
 Enable the NTP service with the command: 'sudo systemctl enable ntp.service'.
 
-Restart the CrunchCam and check that the time is synchronized with the Beam Cruncher client after ~10 minutes (when the Beam Cruncher client is fully setup + running!).
+Restart the CrunchCam and check that the time is synchronized with the Beam Cruncher client after ~10 minutes (when the Beam Cruncher client is fully setup + running!). The time/date can be viewed with the 'date' command.
