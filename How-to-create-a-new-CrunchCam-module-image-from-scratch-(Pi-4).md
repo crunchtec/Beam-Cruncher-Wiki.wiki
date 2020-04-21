@@ -102,3 +102,17 @@ Restart the CrunchCam and check that the time is synchronized with the Beam Crun
 Install Samba with the command 'sudo apt-get install samba'.
 
 This will allow the Beam Cruncher client to resolve the hostname of the CrunchCam.
+
+## Install Basler Drivers (can skip if this camera module will not have Basler support)
+### Download files
+Download pylon ("pylon 6.1.0 Camera Software Suite Linux ARM 32 bit hardfloat") package for Linux: https://www.baslerweb.com/en/sales-support/downloads/software-downloads/#os=linuxarm;version=all;type=pylonsoftware;language=all
+
+Download latest stable pypylon wheel (for Python 3.7 - "cp37"): https://github.com/basler/pypylon/releases
+
+### Install pylon
+Place the pylon .deb package in the home directory (/pi/home/) of the CrunchCam.
+
+Run the following command to install pylon: `sudo dpkg -i [name of pylon .deb package]`
+
+### Install pypylon
+After the pylon install completes, run the following command to install the pypylon python package: `pip3 install [name of pypylon .whl installer]`
