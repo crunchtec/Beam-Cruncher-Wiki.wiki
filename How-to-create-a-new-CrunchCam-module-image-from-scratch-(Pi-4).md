@@ -92,7 +92,7 @@ Disable the systemd time sync service with the command: 'sudo systemctl disable 
 
 Install the NTP service with the command: 'sudo apt-get install ntp'.
 
-Replace the default ntp.conf file (which tells the Pi to sync its time with a local NTP server - the Beam Cruncher computer @ 192.168.1.10) with the ntp.conf file in the CrunchCam repo. This file can be copied into place with the command: 'sudo cp ntp.conf /etc/ntp.conf'.
+Replace the default ntp.conf file (which tells the Pi to sync its time with a local NTP server - the Beam Cruncher computer @ 192.168.1.100) with the ntp.conf file in the CrunchCam repo. This file can be copied into place with the command: 'sudo cp ntp.conf /etc/ntp.conf'.
 
 Enable the NTP service with the command: 'sudo systemctl enable ntp.service'.
 
