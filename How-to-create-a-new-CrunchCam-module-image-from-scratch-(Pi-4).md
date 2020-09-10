@@ -85,6 +85,8 @@ Navigate to the inner CrunchCam directory in the cloned repository by typing 'cd
 
 Replace the default rc.local file (which tells the Pi to launch the CrunchCam.py script at startup) with the CrunchCam rc.local file by typing the command 'sudo cp rc.local /etc/rc.local'.
 
+Make sure this rc.local file is executable by typing the command 'sudo chmod +x /etc/rc.local'.
+
 ## Local NTP Client Setup
 Install ntpdate with the command: 'sudo apt-get install ntpdate'.
 
