@@ -46,7 +46,7 @@ Power the CrunchCam by connecting its Ethernet port to a PoE injector port of a 
 
 Allow the CrunchCam to run for 5 minutes before disconnecting. During this first run, the CrunchCam will take care of setting-up all of the files that we configured earlier.
 
-Finally, after 5 minutes, disconnect the Ethernet cable from the Raspberry Pi 4 and then reconnect the Ethernet cable after a few seconds.
+Finally, after the 5 minutes have passed, disconnect the Ethernet cable from the Raspberry Pi 4 and then reconnect the Ethernet cable after a few seconds.
 
 The CrunchCam has now been assigned a unique hostname, static IP address and serial number. Test with the Beam Cruncher system before shipping.
 
