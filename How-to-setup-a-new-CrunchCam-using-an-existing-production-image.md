@@ -15,7 +15,7 @@ Run .exe file you just downloaded from sourceforge and follow the install wizard
 # Flash the CrunchCam Production Image
 Insert the micro SD card into the Windows computer.
 
-Download the latest CrunchCam production image file from the CrunchFTP FTP server: [\\PiCrunchFTP\CrunchFTP\Beam Cruncher Production\CrunchCam SD Card Images](\\PiCrunchFTP\CrunchFTP\Beam Cruncher Production\CrunchCam SD Card Images)
+Download the latest CrunchCam production image file from the CrunchFTP FTP server: \\\PiCrunchFTP\CrunchFTP\Beam Cruncher Production\CrunchCam SD Card Images
 
 Open the Win32 Disk Imager application and select the desired CrunchCam production image file (naming convention: "CrunchCam_Production_v_[major version #]\_[minor version #]\_[revision #].img").
 
